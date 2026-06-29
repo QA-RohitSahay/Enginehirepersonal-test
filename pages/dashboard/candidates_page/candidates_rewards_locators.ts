@@ -1,0 +1,23 @@
+export const CandidatesRewardsLocators = {
+  rewardsTab: 'text=Rewards',
+  addPointsButton: 'button:has-text("add"), span:has-text("add")',
+  pointsInputField: '[data-test-id="note-dialog-modal"] input[type="text"]',
+  noteTextArea: '[data-test-id="text-area"]',
+  submitButton: 'role=button[name="Submit"]',
+  selectCutoffButton: 'role=button[name="calendar_today Select Cutoff"]',
+  resetRewardPointsHeading: 'role=heading[name="Reset Reward Points"]',
+  arrowRightIcon: 'text=arrow_right',
+  chevronRightButton: 'role=button[name="chevron_right"]',
+  dayButton: (day: string) => `role=button[name="${day}"]`,
+  resetRewardPointsConfirmButton: 'role=button[name="Reset Reward Points"]',
+  acceptButton: '[data-test-id="accept-button"]',
+  closeResultDialogButton: '[data-test-id="result-dialog-close-button"]',
+  itemsPerPageDropdown: '#candidate-modal >> role=combobox',
+  itemsPerPageOption: (option: string) => `role=option[name="${option}"]`,
+  paginationPageButton: (page: string) => `#candidate-modal >> role=list >> text="${page}"`,
+  previousPageButton: 'role=button[name="Previous"]',
+  nextPageButton: '#candidate-modal >> role=button[name="Next"]',
+  rewardsTabIcon: '[data-test-id="menu-bar-reward_point"]',
+  editButton: 'text=edit',
+  numberPointsInputField: '[data-test-id="text-box-with-label-number_points"]'
+};
